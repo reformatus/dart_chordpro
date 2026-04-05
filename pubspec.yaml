@@ -1,0 +1,12 @@
+name: dart_chordpro
+description: Partial ChordPro parser for verse, chorus, bridge, comments, and inline chords.
+version: 0.0.1
+homepage: https://github.com/reformatus/dart_chordpro
+repository: https://github.com/reformatus/dart_chordpro
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+
+dev_dependencies:
+  test: ^1.25.8
+
